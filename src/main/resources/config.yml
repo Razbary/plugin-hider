@@ -1,0 +1,32 @@
+# Commands added below can still be executed by players if they type it into their command prompt even though it does not show up in their tab completer. plugin-hider blocks these commands from being executed and sends this message to them.
+# Supports MiniMessage (https://docs.papermc.io/adventure/minimessage/).
+message: "<red>You cannot use this command.</red>"
+
+# Hide a command by name, in any namespace. "w" hides both "w" and "minecraft:w".
+commands:
+  - "?"
+  - about
+  - help
+  - icanhasbukkit
+  - me
+  - pl
+  - plugins
+  - teammsg
+  - tm
+  - trigger
+  - ver
+  - version
+
+  # - floodgate
+  # - geyser
+  # - linkaccount
+  # - unlinkaccount
+
+# Hide by namespace. "minecraft:w" hides only that command. "minecraft" hides the whole namespace.
+namespaces:
+  - minecraft
+  - bukkit
+
+  # - floodgate
+  # - geyser-spigot
+  # - voicechat

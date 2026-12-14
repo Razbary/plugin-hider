@@ -1,0 +1,12 @@
+.DS_Store
+.freebuff/
+.gradle/
+gradle/
+build/
+out/
+bin/
+.idea/
+*.iml
+.classpath
+.project
+.settings/

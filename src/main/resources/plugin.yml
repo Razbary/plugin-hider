@@ -1,0 +1,15 @@
+name: ${pluginName}
+version: '${pluginVersion}'
+main: ${pluginMain}
+api-version: '${pluginApi}'
+author: ${pluginAuthor}
+description: "${pluginDescription}"
+load: POSTWORLD
+
+permissions:
+  plugin-hider.bypass:
+    description: See and use the commands hidden by plugin-hider.
+    default: op
+  plugin-hider.reload:
+    description: Reloads the config.
+    default: op
